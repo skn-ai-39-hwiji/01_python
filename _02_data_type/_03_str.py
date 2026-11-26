@@ -129,14 +129,3 @@ print(text[::2]) # 파썬텍트마닝완 이
 print(text[::-1]) # 문자열 뒤집기
 print(text[::-2]) # 드가벽 이 스 이
 print(text[4::2])
-
-
-
-
-
-
-
-
-
-
-
