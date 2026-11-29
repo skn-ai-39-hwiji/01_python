@@ -43,10 +43,9 @@ print(not True)
 print("--- and ---")
 print("100 > 0 and 1 == 1:", 100 > 0 and 1 == 1)  # True
 print("30 > 20 and 123 != 123:", 30 > 20 and 123 != 123) # False
-
 print("3 <= -3 and 12 == 12:", 3 <= -3 and 12 == 12) # False
+print("9 >= 9 / 9 * 9 and 12 != 11 + 1:", 9 >= 9 / 9 * 9 and 12 != 11 + 1) # False
 
-print("9 >= 9 / 9 * 9 and 12 != 11 + 1:", 9 >= 9 / 9 * 9 and 12 != 11 + 1)
 
 # or 연산자
 # - 좌항과 우항이 모두 거짓(False)일때만 거짓
@@ -55,24 +54,30 @@ print("9 >= 9 / 9 * 9 and 12 != 11 + 1:", 9 >= 9 / 9 * 9 and 12 != 11 + 1)
 # F or T -> T
 # F or F -> F
 
-print("100 > 0 or 1 == 1:", 100 > 0 or 1 == 1) 
-print("10 * 10 == 100 or 1 != 1:", 10 * 10 == 100 or 1 != 1)
-print("100 == 0 or 10 == 10:", 100 == 0 or 10 == 10)
-print("100 - 1000 > 0 or 23 != 20 + 3:", 100 - 1000 > 0 or 23 != 20 + 3) 
+print("100 > 0 or 1 == 1:", 100 > 0 or 1 == 1)  # True  False
+print("10 * 10 == 100 or 1 != 1:", 10 * 10 == 100 or 1 != 1) # True  False
+print("100 == 0 or 10 == 10:", 100 == 0 or 10 == 10) # True  False
+print("100 - 1000 > 0 or 23 != 20 + 3:", 100 - 1000 > 0 or 23 != 20 + 3)  # True  False
 
-print("--- 합격 또는 불합격 여부 판별하기---")
-# 조건 : 각 과목 점수가 40점 이상이고, 평균 60점이상만 True, 나머진 False
+
+print("--- 합격 또는 불합격 여부 판별하기 ---")
+# 조건 : 각 과목 점수가 40점 이상이고 평균 60점 이상만 True, 나머진 False
 
 kor = 70
 eng = 50
 
-result = (kor >=40) and (eng >=40) and (kor+eng) / 2 >=60  #true / false가 되도록 연산 작성
+# True / False가 되도록 연산 작성
+result =  (kor >= 40) and (eng >= 40) and (kor + eng)/2 >= 60
 
-print("합격여부 : " , result)
+print("합격여부: ", result)
 
-print("합격" if result else "불합격")
+print ("합격" if result else '불합격')
 
 
 # 논리 연산자(not, and, or), 비교 연산자(>, <, >=, <=, ==, !=)의 결과는
 # 항상 자료형이 bool 이다
+
+
+
+
 

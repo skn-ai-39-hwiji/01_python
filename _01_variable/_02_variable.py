@@ -1,19 +1,16 @@
-
 # 변수 (variable)
-# - 값을 저장하는 메모리 공간
-# - 변수 선언과 동시에 값(Literal)을 할당할수 있다.
+# - 값(Literal)을 저장하는 메모리 공간
+# - 변수 선언과 동시에 값(Literal)을 할당할 수 있다.
 
 # 변수 선언과 동시에 대입
-a = 10 # a변수에 10을 저장(대입)한다.
-b = "홍길동" 
+a = 10 #  a변수에 10을 저장(대입)한다.
+b = "홍길동"
 
-num = a # num 변수에 a(10)대입
-print('a:', a )
-print('b:', b )
-print('num:', num )
+num = a  # num 변수에 a(10) 대입
 
-
-
+print('a: ', a)
+print('b: ', b)
+print('num: ', num)
 
 """
 변수명 작성요령
@@ -53,10 +50,6 @@ print(_1st_user)
 import keyword
 print(keyword.kwlist)
 
-#false = 100 
-
-#**직관적인 변수명**을 사용한다.
-
 # False = 100
 
 # 직관적인 변수명을 사용한다
@@ -66,3 +59,10 @@ name = "이름"
 
 #사용자 가입일
 user_enroll_date = "2026-11-25"
+
+
+
+
+
+
+

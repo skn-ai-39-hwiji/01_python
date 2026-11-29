@@ -6,10 +6,6 @@ name = input()
 phrase = input()
 # 3) 안내문, 글자 수, 표식을 담을 결과를 완성해 보세요.
 # TODO: 입력한 문자열을 이용해 출력할 내용을 만드세요.
-print(f"안내:", name ,'/', phrase)
-print(f"글자 수:" , len(phrase))
-print(f"표식:" ,"#"*len(phrase))
-
-
+result = None
 # 4) 완성한 결과를 출력해 보세요.
-
+print(result)
