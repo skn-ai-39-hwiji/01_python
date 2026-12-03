@@ -16,14 +16,16 @@ st.write("streamlit은 **markdown**을 지원합니다. :smile:")
 st.markdown("`write` 또는 `markdown` 메서드를 사용하세요.")
 st.html("<h3>심지어 HTML도 지원합니다.</h3>")
 
+
 st.subheader(":red[magic]", divider="red")
 st.write('Streamlit은 변수나 리터럴 값이 한 줄에 따로 있는 것을 발견하면 자동으로 화면에 값을 기록합니다.')
 
 
 100
 "hello"
-lst= [1,2,3,4,5]
+lst = [1,2,3,4,5]
 lst
+
 
 # latex: 수학 식
 st.latex(r'''
@@ -31,6 +33,8 @@ st.latex(r'''
     \sum_{k=0}^{n-1} ar^k =
     a \left(\frac{1-r^{n}}{1-r}\right)
     ''')
+
+
 
 # columns(n): 컬럼 분할
 col1, col2, col3 = st.columns(3)
@@ -48,6 +52,3 @@ st.badge("Success", icon=":material/check:", color="green")
 st.markdown(
     ":violet-badge[:material/star: Favorite] :orange-badge[⚠️ Needs review] :gray-badge[Deprecated]"
 )
-
-
-
