@@ -38,16 +38,17 @@ print("__name__:", __name__) # __main__
 from 패키지명 import 모듈명
 """
 
-"""
+'''
 from skn import my_math
 # import된 py 파일(모듈)의 모든 내용 바로 실행된다.
 
-print("my_math.pi: ", my_math.pi)
-print("my_math.x: ", my_math.x)
-print("my_math.__z: ", my_math.__z) # private 변수도 호출은 가능
+print("my_math.pi: ", my_math.pi) # my_math.pi:  3.14
+print("my_math.x: ", my_math.x)   #my_math.x:  20
+print("my_math.__z: ", my_math.__z) # private 변수도 호출은 가능 
+                                    # my_math.__z:  hello, my_math
 print("my_math.add(10,20): ", my_math.add(10,20))
-"""
 
+'''
 
 """
 # from skn import my_math
